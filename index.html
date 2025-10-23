@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>70 Years of Grace & Legacy - Alhaji Kabir Abdulfatah Mohammed</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="title" content="70 Years of Grace - Alhaji Kabir Abdulfatah Mohammed">
+    <meta name="description" content="A heartfelt birthday tribute from daughter Ruwaida Kabir celebrating 70 years of wisdom, love and legacy">
+    <meta name="keywords" content="Alhaji Kabir Abdulfatah Mohammed, 70th birthday, family tribute, Ruwaida Kabir, PTDF, Nigerian leader">
+    <meta name="author" content="Ruwaida Kabir">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nuhudatti.github.io/Alhaji-kabir-birthday/">
+    <meta property="og:title" content="70 Years of Grace - Alhaji Kabir Abdulfatah Mohammed">
+    <meta property="og:description" content="A daughter's heartfelt tribute celebrating her father's 70 years of wisdom and legacy">
+    <meta property="og:image" content="meta.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nuhudatti.github.io/Alhaji-kabir-birthday/">
+    <meta property="twitter:title" content="70 Years of Grace - Alhaji Kabir Abdulfatah Mohammed">
+    <meta property="twitter:description" content="A daughter's heartfelt tribute celebrating her father's 70 years of wisdom and legacy">
+    <meta property="twitter:image" content="meta.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --deep-blue: #1a365d;
+            --cream: #faf9f6;
+            --soft-gold: #f4e4a6;
+            --dark-blue: #0f1e36;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--cream);
+            color: #333;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        
+        .section {
+            min-height: 100vh;
+            padding: 6rem 2rem;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(15, 30, 54, 0.9)), 
+                        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%231a365d"/><path d="M30,30 Q50,20 70,30 T90,50 T70,70 T50,80 T30,70 T10,50 T30,30 Z" fill="none" stroke="%23D4AF37" stroke-width="0.5" opacity="0.3"/></svg>');
+            background-size: cover;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            z-index: 10;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .hero-quote {
+            font-style: italic;
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .gold-divider {
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 2rem auto;
+            width: 200px;
+            opacity: 0;
+        }
+        
+        .floating-hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+        
+        .heart {
+            position: absolute;
+            color: var(--gold);
+            opacity: 0.3;
+            font-size: 1.5rem;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+        
+        /* Daughter's Words Section */
+        .daughter-words {
+            background: var(--cream);
+            color: var(--dark-blue);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--deep-blue);
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--gold);
+        }
+        
+        .daughter-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--gold);
+            text-align: right;
+            margin-top: 3rem;
+        }
+        
+        /* Photo Gallery */
+        .photo-gallery {
+            background: var(--dark-blue);
+            color: white;
+        }
+        
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            height: 400px;
+            background: #2a4365;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .gallery-placeholder {
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .gallery-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        /* Legacy Section */
+        .legacy {
+            background: var(--cream);
+        }
+        
+        .legacy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .legacy-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .legacy-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .legacy-icon {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+        
+        .legacy-card h3 {
+            color: var(--deep-blue);
+            margin-bottom: 1rem;
+        }
+        
+        /* Wishes Section */
+        .wishes {
+            background: linear-gradient(135deg, var(--deep-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+        }
+        
+        .wishes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .wish-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .wish-author {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        /* Prayers Section */
+        .prayers {
+            background: var(--cream);
+            text-align: center;
+        }
+        
+        .prayer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: var(--deep-blue);
+        }
+        
+        .quran-verse {
+            font-style: italic;
+            margin: 2rem 0;
+            padding: 2rem;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid var(--gold);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark-blue);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+        
+        .footer-heart {
+            color: var(--gold);
+            margin: 0 0.5rem;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+        
+        .is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .section {
+                padding: 4rem 1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        .gallery-item {
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.gallery-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 16px;
+  opacity: 0;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+.author-avatar {
+  width: 45px; /* same size as icon */
+  height: 45px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6; /* soft neutral background */
+  border: 2px solid #e5e7eb;
+}
+
+.author-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero section">
+        <div class="floating-hearts">
+            <!-- Hearts will be added with JavaScript -->
+        </div>
+        <div class="hero-content">
+            <h1 class="fade-in">Happy 70th Birthday, Daddy</h1>
+            <div class="gold-divider fade-in"></div>
+            <p class="hero-subtitle fade-in">To Alhaji Kabir Abdulfatah Mohammed</p>
+            <p class="hero-quote fade-in">"Your life is not just a story, it's a legacy that continues to teach us love, faith, and greatness."</p>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daughter's Words -->
+    <section class="daughter-words section">
+        <div class="container">
+            <h2 class="section-title">A Daughter's Heartfelt Words</h2>
+            <div class="daughter-content fade-in">
+                <p>My dearest Daddy,</p>
+                <br>
+                <p>As I sit down to write these words, my heart overflows with gratitude for the incredible man you are. For seventy years, you have walked this earth with grace, wisdom, and an unwavering commitment to making the world better for everyone around you.</p>
+                <br>
+                <p>I remember watching you when I was a child—how your quiet strength seemed to calm every storm, how your wisdom illuminated even the darkest paths. You built bridges where others saw walls, gave counsel where others offered only words, and carried every one of us with love deeper than we could ever measure.</p>
+                <br>
+                <p>Your dedication to Nigeria, especially through your work, has inspired generations. But beyond the titles and accomplishments, it's your character that shines brightest—your integrity, your humility, your unwavering faith.</p>
+                <br>
+                <p>On this milestone birthday, I celebrate not just the years you've lived, but the lives you've touched. The family you've nurtured. The legacy you've built that will outlive us all.</p>
+                <br>
+                <p>You are my first hero, my life's teacher, and my forever pride. May Allah continue to bless you with peace, health, and unending joy in the years ahead.</p>
+                <br>
+                <p>With all the love my heart can hold,</p>
+                <div class="signature">Ruwaida Kabir</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="photo-gallery section">
+        <div class="container">
+            <h2 class="section-title">Memories Through the Years</h2>
+            <div class="gallery-container">
+
+                  <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0007.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div> 
+
+                 <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0018.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div>
+
+               
+
+                
+
+                 <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0014.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div>
+
+                <div class="gallery-item fade-in">
+  <img src="./img/IMG-20251023-WA0004.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+</div>
+
+ <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0012.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div>
+
+<div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0017.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div>
+
+                
+
+                <!-- <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0005.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div> -->
+
+              
+
+                <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0008.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div>
+
+                <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0010.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div>
+
+                <!-- <div class="gallery-item fade-in">
+                    <img src="images/kabir-ptdf.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div> -->
+
+<!--                
+                <div class="gallery-item fade-in">
+                    <img src="./img/IMG-20251023-WA0013.jpg" alt="Kabir Abdulfatah Mohammed during PTDF days" class="gallery-photo">
+                </div> -->
+
+                
+               
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy Section -->
+    <section class="legacy section">
+        <div class="container">
+            <h2 class="section-title">The Legacy Lives On</h2>
+            <div class="legacy-grid">
+                <div class="legacy-card fade-in">
+                    <div class="legacy-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Service to Nigeria</h3>
+                    <p>Dedicated years to national development, empowering future generations through education and opportunity.</p>
+                </div>
+                <div class="legacy-card fade-in">
+                    <div class="legacy-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Family Foundation</h3>
+                    <p>Built a loving, supportive family that stands as a testament to your values of unity, respect, and unconditional love.</p>
+                </div>
+                <div class="legacy-card fade-in">
+                    <div class="legacy-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Wisdom & Guidance</h3>
+                    <p>Your counsel has shaped careers, resolved conflicts, and illuminated paths for countless individuals.</p>
+                </div>
+                <div class="legacy-card fade-in">
+                    <div class="legacy-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Exemplary Character</h3>
+                    <p>Living proof that true greatness lies in integrity, humility, and service to others.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section class="wishes section">
+        <div class="container">
+            <h2 class="section-title">Family & Friends' Wishes</h2>
+            <div class="wishes-container">
+                <div class="wish-card fade-in">
+                    <div class="wish-author">
+                       <div class="author-avatar">
+  <img src="./img/ruwaidis.jpg" alt="ruwayda kabur - Datti Visionart">
+</div>
+
+                        <div>
+                            <h4>Daughter</h4>
+                            <p>Ruwayda Kabir</p>
+                        </div>
+                    </div>
+                        <blockquote>
+      "Daddy, your guidance has always been the compass that led our family through every storm. 
+      Happy 70th Birthday, with all my love — Ruwaida."
+    </blockquote>
+                </div>
+                <div class="wish-card fade-in">
+                    <div class="wish-author">
+                        <div class="author-avatar">
+  <img src="./img/haj..jpg" alt="haj. aishatu - Datti Visionart">
+</div>
+
+                        <div>
+                            <h4>Niece</h4>
+                            <p>Haj. Aisha Muhammad</p>
+                        </div>
+                    </div>
+                    <p> "Dear Uncle, your kindness, wisdom, and steady presence have shaped so many of our lives. 
+      I’m forever proud to call you my uncle. Wishing you a blessed 70th birthday filled with joy and peace."
+</p>
+                </div>
+                <div class="wish-card fade-in">
+                    <div class="wish-author">
+                        <div class="author-avatar">
+  <img src="./img/datti.jpg" alt="Haj. Aishatu Muhammd  - Datti Visionart">
+</div>
+
+                        <div>
+                            <h4>Visionary</h4>
+                            <p>Nuhu Muhammad Datti</p>
+                        </div>
+                    </div>
+                    <p>"Your life’s journey is a masterpiece of wisdom, faith, and legacy. 
+    You’ve inspired generations to lead with purpose and live with integrity. 
+    Your story continues to light a path for dreamers like me — may this 70th chapter be filled with peace, pride, and divine blessings."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayers Section -->
+    <section class="prayers section">
+        <div class="container">
+            <h2 class="section-title">Prayers and Blessings</h2>
+            <div class="prayer-content fade-in">
+                <p>May Allah continue to protect you, lengthen your years in good health, fill your heart with serenity, and grant you the highest ranks in Jannah.</p>
+                
+                <div class="quran-verse fade-in">
+                    <p>"And We have certainly honored the children of Adam and carried them on the land and sea and provided for them of the good things and preferred them over much of what We have created, with [definite] preference."</p>
+                    <p class="verse-reference">— Qur'an 17:70</p>
+                </div>
+                
+                <p>On this blessed occasion of your 70th birthday, we thank Allah for the gift of your life and pray that He continues to shower His endless blessings upon you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Built with <span class="footer-heart">❤️</span> by your daughter, Ruwaida Kabir</p>
+            <p>For Daddy's 70th Birthday — A Legacy That Will Never Fade</p>
+            <p class="copyright">© 2025 Family of Alhaji Kabir Abdulfatah Mohammed</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize GSAP and ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+        
+        // Create floating hearts
+        function createHearts() {
+            const heartsContainer = document.querySelector('.floating-hearts');
+            const heartCount = 15;
+            
+            for (let i = 0; i < heartCount; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = '❤️';
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.top = `${Math.random() * 100}%`;
+                heart.style.animationDelay = `${Math.random() * 5}s`;
+                heartsContainer.appendChild(heart);
+            }
+        }
+        
+        // Animate elements on scroll
+        function initScrollAnimations() {
+            // Animate hero elements
+            gsap.to('.hero h1', {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                delay: 0.5
+            });
+            
+            gsap.to('.hero-subtitle', {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                delay: 0.8
+            });
+            
+            gsap.to('.hero-quote', {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                delay: 1.1
+            });
+            
+            gsap.to('.gold-divider', {
+                opacity: 1,
+                duration: 1,
+                delay: 1.4
+            });
+            
+            // Animate other sections
+            gsap.utils.toArray('.fade-in').forEach(el => {
+                gsap.fromTo(el, 
+                    { opacity: 0, y: 30 },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        duration: 1,
+                        scrollTrigger: {
+                            trigger: el,
+                            start: "top 85%",
+                            toggleActions: "play none none none"
+                        }
+                    }
+                );
+            });
+        }
+        
+        // Add interactive elements
+        function addInteractivity() {
+            // Add click to gallery items to show full image (placeholder)
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    alert('In the complete version, this would open a full-size image viewer with all family photos.');
+                });
+            });
+            
+            // Add subtle background music (optional)
+            const audio = new Audio('data:audio/mpeg;base64,SUQzBAAAAAABEVRYWFgAAAAtAAADY29tbWVudABCaWdTb3VuZEJhbmsuY29tIC8gTGFzb25pY1N0dWRpb3MuY29tAFRYWFgAAAAKAAADc2luZ2xlIGxvb25lcXVpdm9jYWwgc2lsZW5jZQBURU5DAAAAHQAAA1NvdW5kIEtpZHMgU291bmQgRWZmZWN0cy5jb20AVFlFUgAAAA8AAANMb29uZXF1aXZvY2Fs/////wAAAAAXWFhYAAAAEQAAA09ubHkgc291bmQgZWZmZWN0');
+            audio.volume = 0.3;
+            audio.loop = true;
+            
+            // Uncomment to enable background music (with user interaction)
+            // document.addEventListener('click', function() {
+            //     audio.play().catch(e => console.log('Audio play failed:', e));
+            // }, { once: true });
+        }
+        
+        // Initialize everything when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            createHearts();
+            initScrollAnimations();
+            addInteractivity();
+            
+            // Add a special message in console
+            console.log(`%c 
+   🎉 Happy 70th Birthday, Alhaji Kabir Abdulfatah Mohammed! 🎉
+   May your legacy continue to inspire generations to come.
+   With love from your daughter, Ruwaida Kabir
+            `, 'font-family: "Playfair Display", serif; font-size: 16px; color: #D4AF37;');
+        });
+    </script>
+</body>
+</html>
